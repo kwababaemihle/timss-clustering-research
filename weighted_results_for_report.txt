@@ -1,0 +1,14 @@
+Table X: Comparison of Unweighted vs Weighted Estimates
+-----------------------------------------------------------
+Statistic                           Unweighted             Weighted
+-----------------------------------------------------------
+Mean math score                         393.01               396.53
+Homework frequency                      -20.51               -24.90
+Independent work                          4.01                 4.24
+Age                                      -1.57                -1.56
+Books at home (SES)                      -1.98                -0.89
+Gender                                   -1.13                -1.90
+R-squared                               0.0746               0.0978
+-----------------------------------------------------------
+
+Silhouette score for k=3: 0.068
